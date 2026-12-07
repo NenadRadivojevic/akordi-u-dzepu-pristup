@@ -1,0 +1,11 @@
+name: Zahtev za pristup
+description: Pristup aplikaciji Akordi u džepu
+title: "Zahtev za pristup"
+body:
+  - type: input
+    id: ko
+    attributes:
+      label: Ko si?
+      description: Zahtev je javno vidljiv.
+    validations:
+      required: true
