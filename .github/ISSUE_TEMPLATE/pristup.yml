@@ -1,6 +1,8 @@
 name: Zahtev za pristup
 description: Pristup aplikaciji Akordi u džepu
 title: "Zahtev za pristup"
+assignees:
+  - NenadRadivojevic
 body:
   - type: input
     id: ko
